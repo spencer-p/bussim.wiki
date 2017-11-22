@@ -68,9 +68,9 @@ Field | Description
 --- | ---
 ToStop | The bus stop that this bus goes to
 FromStop | The bus stop this bus comes from
-Distance | Distance between those two stops
+Distance | Distance between those two stops (unit doesn't matter)
 Capacity | Number of people that can ride said bus
-Speed | Speed at which the bus travels
+Speed | Speed at which the bus travels (units per **hour**)
 VehicleCount | Number of buses running this route
 
 Please note that to encode an entire bus route, you must specify one of these objects for each connection between bus stops. Also be aware that these bus routes are unidirectional - the bus does not go both ways unless you have two objects with the from/to swapped.
@@ -84,7 +84,7 @@ Field | Description
 Count | Number of agents to generate
 Destination | Where the generated agents will be headed
 Start | Where the generated agents will start from
-MaxLeaveTime | The time that agents leave in the morning will be in the range [0, MaxLeaveTime]
+MaxLeaveTime | The time that agents leave in the morning will be in the range [0, MaxLeaveTime] (integer, minutes)
 
 ## Errors
 
