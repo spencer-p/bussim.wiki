@@ -56,7 +56,7 @@ Be careful about naming your output files. If you specify a file that already ex
 
 ## Getting around with Linux
 
-There should be an easy to find file manager (probably called "Files") that will let you graphically manage your files. You can choose to manage input and output files however you like.
+There should be an easy to find file manager (probably called "Files") that will let you graphically manage your files. You can choose to manage input and output files however you like. If you drag and drop a file onto the terminal, it will copy the file location in (so you don't have to type it yourself!).
 
 There should also be a text editor (probably called "Text Editor") that you can use to create your input files and view output files.
 
